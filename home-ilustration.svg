@@ -1,0 +1,57 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#F8F9FA"/>
+  
+  <!-- Land/Territory base -->
+  <path d="M50 220 Q200 180 350 210 L350 280 L50 280 Z" fill="#E8F5E8"/>
+  <path d="M70 230 Q180 200 330 225 L330 270 L70 270 Z" fill="#D4F4D4"/>
+  
+  <!-- Buildings/Houses representing properties -->
+  <rect x="100" y="190" width="30" height="40" fill="#8B4513" rx="2"/>
+  <polygon points="100,190 115,175 130,190" fill="#CD853F"/>
+  
+  <rect x="180" y="185" width="35" height="45" fill="#8B4513" rx="2"/>
+  <polygon points="180,185 197.5,168 215,185" fill="#CD853F"/>
+  
+  <rect x="270" y="195" width="28" height="35" fill="#8B4513" rx="2"/>
+  <polygon points="270,195 284,182 298,195" fill="#CD853F"/>
+  
+  <!-- AI Brain/Circuit representation -->
+  <circle cx="200" cy="120" r="45" fill="#E3F2FD" stroke="#2196F3" stroke-width="2"/>
+  
+  <!-- Neural network lines -->
+  <path d="M170 100 Q200 80 230 100" stroke="#2196F3" stroke-width="2" fill="none"/>
+  <path d="M170 140 Q200 160 230 140" stroke="#2196F3" stroke-width="2" fill="none"/>
+  <path d="M155 120 Q200 120 245 120" stroke="#2196F3" stroke-width="2" fill="none"/>
+  
+  <!-- AI nodes -->
+  <circle cx="170" cy="100" r="4" fill="#2196F3"/>
+  <circle cx="230" cy="100" r="4" fill="#2196F3"/>
+  <circle cx="170" cy="140" r="4" fill="#2196F3"/>
+  <circle cx="230" cy="140" r="4" fill="#2196F3"/>
+  <circle cx="200" cy="120" r="6" fill="#1976D2"/>
+  
+  <!-- Survey/Map tools -->
+  <rect x="320" y="80" width="40" height="30" fill="#FFF" stroke="#666" stroke-width="1" rx="2"/>
+  <path d="M325 85 L355 85 M325 90 L350 90 M325 95 L345 95 M325 100 L340 100" stroke="#666" stroke-width="1"/>
+  
+  <!-- Compass/Survey tool -->
+  <circle cx="80" cy="90" r="15" fill="#FFF" stroke="#666" stroke-width="2"/>
+  <path d="M80 80 L80 100 M70 90 L90 90" stroke="#666" stroke-width="1"/>
+  <circle cx="80" cy="90" r="3" fill="#FF5722"/>
+  
+  <!-- Data points/coordinates -->
+  <circle cx="120" cy="50" r="3" fill="#4CAF50"/>
+  <circle cx="280" cy="60" r="3" fill="#4CAF50"/>
+  <circle cx="310" cy="40" r="3" fill="#4CAF50"/>
+  
+  <!-- Connection lines representing data flow -->
+  <path d="M120 50 Q160 80 200 120" stroke="#4CAF50" stroke-width="1" stroke-dasharray="3,3" fill="none"/>
+  <path d="M280 60 Q240 80 200 120" stroke="#4CAF50" stroke-width="1" stroke-dasharray="3,3" fill="none"/>
+  <path d="M310 40 Q250 70 200 120" stroke="#4CAF50" stroke-width="1" stroke-dasharray="3,3" fill="none"/>
+  
+  <!-- Digital elements -->
+  <rect x="60" y="160" width="20" height="2" fill="#FF9800"/>
+  <rect x="320" y="170" width="25" height="2" fill="#FF9800"/>
+  <rect x="290" y="130" width="15" height="2" fill="#FF9800"/>
+</svg>

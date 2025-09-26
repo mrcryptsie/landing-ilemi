@@ -1,0 +1,44 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="#FFF3E0" stroke="#FF9800" stroke-width="2"/>
+  
+  <!-- Global communication symbol -->
+  <circle cx="100" cy="100" r="40" fill="none" stroke="#2196F3" stroke-width="2"/>
+  
+  <!-- Language bubbles -->
+  <rect x="60" y="60" width="25" height="15" fill="#4CAF50" rx="7"/>
+  <text x="72" y="70" text-anchor="middle" fill="white" font-family="Arial" font-size="8" font-weight="bold">FR</text>
+  
+  <rect x="130" y="70" width="25" height="15" fill="#FF5722" rx="7"/>
+  <text x="142" y="80" text-anchor="middle" fill="white" font-family="Arial" font-size="8" font-weight="bold">EN</text>
+  
+  <rect x="115" y="120" width="25" height="15" fill="#9C27B0" rx="7"/>
+  <text x="127" y="130" text-anchor="middle" fill="white" font-family="Arial" font-size="8" font-weight="bold">FON</text>
+  
+  <rect x="55" y="125" width="25" height="15" fill="#FF9800" rx="7"/>
+  <text x="67" y="135" text-anchor="middle" fill="white" font-family="Arial" font-size="8" font-weight="bold">YOR</text>
+  
+  <!-- AI Translation center -->
+  <circle cx="100" cy="100" r="15" fill="#E3F2FD" stroke="#2196F3" stroke-width="2"/>
+  <circle cx="100" cy="100" r="3" fill="#1976D2"/>
+  
+  <!-- Connection lines from AI to languages -->
+  <path d="M85 85 Q80 70 72 67" stroke="#2196F3" stroke-width="1" stroke-dasharray="2,2" fill="none"/>
+  <path d="M115 85 Q130 75 142 77" stroke="#2196F3" stroke-width="1" stroke-dasharray="2,2" fill="none"/>
+  <path d="M115 115 Q120 125 127 127" stroke="#2196F3" stroke-width="1" stroke-dasharray="2,2" fill="none"/>
+  <path d="M85 115 Q70 120 67 132" stroke="#2196F3" stroke-width="1" stroke-dasharray="2,2" fill="none"/>
+  
+  <!-- Universal access symbol -->
+  <circle cx="100" cy="50" r="12" fill="#4CAF50"/>
+  <path d="M94 50 L100 56 L106 50" stroke="white" stroke-width="2" fill="none"/>
+  <path d="M100 44 L100 56" stroke="white" stroke-width="2"/>
+  
+  <!-- Accessibility text -->
+  <text x="100" y="170" text-anchor="middle" fill="#666" font-family="Arial" font-size="10" font-weight="bold">ACCESSIBLE À TOUS</text>
+  
+  <!-- World connection -->
+  <path d="M50 100 Q75 80 100 100" stroke="#4CAF50" stroke-width="1" stroke-dasharray="3,3" fill="none"/>
+  <path d="M150 100 Q125 80 100 100" stroke="#4CAF50" stroke-width="1" stroke-dasharray="3,3" fill="none"/>
+  <circle cx="50" cy="100" r="3" fill="#4CAF50"/>
+  <circle cx="150" cy="100" r="3" fill="#4CAF50"/>
+</svg>
